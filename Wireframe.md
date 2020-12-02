@@ -1,7 +1,7 @@
 **All pages have the same view of services.**  
   
-One page to show all informations:  
-![img](ressources/Consultation.png)  
+All pages :)
 
-One page to display specific informations:
-![img](ressources/details_consultation.png)  
+![img](ressources/cynoclient.png)  
+
+(pdf in ressources or discord)
